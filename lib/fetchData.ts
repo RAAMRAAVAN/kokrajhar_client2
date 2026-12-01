@@ -69,6 +69,12 @@ export const StaticHospital = () => {
       smallName: "Barpeta",
       domain: "https://barpetacancercentre.org/",
     });
+    case 11: return ({
+      id: 11,
+      HospitalName: "DIPHU CANCER CENTRE",
+      smallName: "Diphu",
+      domain: "https://diphucancercentre.org/",
+    });
     default:
       return {
         id: 0,

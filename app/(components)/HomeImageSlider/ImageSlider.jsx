@@ -18,7 +18,7 @@ const ImageSlider = ({ Images = [] }) => {
     <Box
       sx={{
         display: "flex",
-        width: { xs: "100%", md: "60%" },
+        width: { xs: "100%", md: "100%" },
         overflow: "hidden",
         boxShadow: "0 4px 10px rgba(0, 0, 0, 0.2)",
         position: "relative",
@@ -63,7 +63,7 @@ const ImageSlider = ({ Images = [] }) => {
               <Image
                 src={`https://accf-api.cancercareinstituteguwahati.org/storage/${image.photo}`}
                 alt="img"
-                width={600}
+                width={1200}
                 height={300}
                 style={{
                   width: "100%",

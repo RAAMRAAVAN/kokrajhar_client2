@@ -22,6 +22,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "next.config.ts", "app/(root)/consultants/DoctorsList.jsx", "app/(components)/Navbar/Navbar.jsx", "app/(root)/consultants/ConsultantsClient.jsx", "lib/fetchData.ts"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "next.config.ts", "app/(root)/consultants/DoctorsList.jsx", "app/(components)/Navbar/Navbar.jsx", "app/(root)/consultants/ConsultantsClient.jsx", "lib/fetchData.ts", "app/(root)/patient/page.jsx"],
   "exclude": ["node_modules"]
 }
