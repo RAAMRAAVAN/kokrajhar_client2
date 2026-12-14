@@ -17,6 +17,7 @@ import ScrollReveal from "./Animation/ScrollReveal";
 import Partners from "./Partners/Partners";
 import WhatsHappening from "./WhatsHappening";
 import VideoGrid from "./Videos/VideoGrid";
+import HospitalHeroSlider from "./HospitalHeroSlider";
 import { LatestVideos2 } from "@/lib/fetchData";
 import SearchDoctors from "./DoctorCard/SearchDoctors";
 import { selectDoctors } from "@/redux/features/doctorSlice";
@@ -209,7 +210,8 @@ const ScrollNav = () => {
           }}
         >
           <Suspense fallback={<Loader />}>
-            <ImageSliderMain />
+            {/* <ImageSliderMain /> Replaced by new slider with video  */}
+            <HospitalHeroSlider />
           </Suspense>
 
           <Box px={2} sx={{ width: { xs: "100%", md: "100%" } }}>

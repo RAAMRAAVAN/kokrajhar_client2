@@ -14,10 +14,10 @@ import Loader from "../Loader";
 import ScrollReveal from "../Animation/ScrollReveal";
 
 const ContactPage = () => {
-    const [name, setName] = useState(null);
+    const [name, setName] = useState('');
     const [email, setEmail] = useState('');
-    const [mobileNo, setMobileNo] = useState(null);
-    const [message, setMessage] = useState(null);
+    const [mobileNo, setMobileNo] = useState('');
+    const [message, setMessage] = useState('');
     const [errormsg, setErrormsg] = useState('');
     const [openError, setOpenError] = useState(false);
     const [errorType, setErrorType] = useState('error');
@@ -297,7 +297,6 @@ const ContactPage = () => {
                                             label="Name"
                                             value={name}
                                             onChange={(e) => setName(e.target.value)}
-                                            defaultValue=""
                                             placeholder="Enter Your Name"
                                             variant="filled"
                                             fullWidth
@@ -334,7 +333,6 @@ const ContactPage = () => {
                                             required
                                             id="filled-required"
                                             label="E-mail"
-                                            defaultValue=""
                                             value={email}
                                             onChange={(e) => setEmail(e.target.value)}
                                             placeholder="Enter Your E-mail"
@@ -374,7 +372,6 @@ const ContactPage = () => {
                                             required
                                             id="filled-required"
                                             label="Mobile No."
-                                            defaultValue=""
                                             value={mobileNo}
                                             onChange={(e) => setMobileNo(e.target.value)}
                                             placeholder="Enter Your Phone Number"

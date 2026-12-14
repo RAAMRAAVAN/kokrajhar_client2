@@ -40,7 +40,6 @@ const Header = () => {
 
     return (
         <>
-            {/* Header Top Section */}
             <Box
                 sx={{
                     width: "100%",
@@ -56,10 +55,10 @@ const Header = () => {
                     // border:"1px black solid",
                     marginBottom: { xs: '0px', md: '0px' }
                 }}
-            // mb={2}
             >
+
+
                 <Grid container alignItems="center" justifyContent="space-between" spacing={2} width="100%">
-                    {/* Logo & Hospital Name */}
 
                     <Grid
                         item
@@ -70,7 +69,6 @@ const Header = () => {
                             flexDirection: { xs: "column", md: "row" },
                             alignItems: { xs: "center", md: "center" },
                             gap: 2,
-                            // position: 'relative'
                         }}
                     >
                         <Box sx={{
@@ -80,10 +78,10 @@ const Header = () => {
                                 <Image
                                     src={`https://accf-api.cancercareinstituteguwahati.org/storage/${removeBackslashes(HospitalDetails.logo_primary)}`}
                                     alt="ACCF Logo"
-                                    width={100}
-                                    height={100}
+                                    width={50}
+                                    height={50}
                                     priority
-                                    style={{ objectFit: "contain", width: '100px', height: '100px', cursor: 'pointer' }}
+                                    style={{ objectFit: "contain", width: '50px', height: '50px', cursor: 'pointer' }}
                                     onClick={() => window.location.href = '/'}
                                 />}
                         </Box>
@@ -98,12 +96,12 @@ const Header = () => {
                                 sx={{
                                     color: "#bf1e2e",
                                     fontWeight: "bold",
-                                    fontSize: { xs: "24px", sm: "18px", md: "20px" },
+                                    fontSize: { xs: "24px", sm: "18px", md: "10px" },
                                 }}
                             >
                                 {HospitalDetails?.name || "Hospital Name"}
                             </Typography>
-                            <Typography variant="body2" sx={{ color: "#bf1e2e", fontSize: { xs: "12px", sm: "14px" } }}>
+                            <Typography variant="body2" sx={{ color: "#bf1e2e", fontSize: { xs: "12px", sm: "14px", md: '7px' } }}>
                                 A Unit Of Assam Cancer Care Foundation
                             </Typography>
                         </Box>
@@ -119,51 +117,17 @@ const Header = () => {
                                     width={100}
                                     height={100}
                                     priority
-                                    style={{ objectFit: "contain", width: '100px', height: '100px', cursor: 'pointer' }}
+                                    style={{ objectFit: "contain", width: '50px', height: '50px', cursor: 'pointer' }}
                                     onClick={() => window.location.href = '/'}
                                 />}
                         </Box>
 
                     </Grid>
 
-                    {/* Contact Info and Social Icons */}
-                    <Grid item xs={12} md={5} sx={{ textAlign: { xs: "center", md: "right" }, display: { xs: 'none', md: 'flex' }, flexDirection: 'column' }}>
-                        <Typography
-                            variant="h6"
-                            component="a"
-                            href="tel:18003454325"
-                            sx={{
-                                fontWeight: 800,
-                                color: color1,
-                                fontSize: { xs: "14px", sm: "16px", md: "14px" },
-                                textDecoration: "none",
-                                cursor: "pointer",
-                            }}
-                        >
-                            FOR QUERY & APPOINTMENT, CALL 18003454325
-                        </Typography>
-                        <Typography fontSize={12} color={color1} textAlign='end'>(9:00 AM to 5:00 PM IST, Monday to Saturday)</Typography>
-                        <Box
-                            sx={{
-                                display: "flex",
-                                gap: "10px",
-                                justifyContent: { xs: "center", md: "flex-end" },
-                                mt: 1,
-                            }}
-                        >
-                            <SocialIcons />
-                        </Box>
-
-
-
-                    </Grid>
-
                 </Grid>
             </Box>
 
-            <Typography textAlign='center' sx={{ display: { md: 'none', lg: 'none', sm: 'flex', xs: 'flex', xl: 'none' }, justifyContent: 'center' }} marginTop={1} color="#bf1e2e" fontWeight='bold'>{HospitalDetails?.name}</Typography>
 
-            {/* Sticky Navbar */}
             <Box
                 sx={{
                     width: "100%",
@@ -181,12 +145,9 @@ const Header = () => {
                     <hr style={{ borderTop: "1px solid lightgray", width: '100%' }} />
                 </Box>
             </Box>
-            {/* {VideosAccess?<Box display="flex" width="100%" justifyContent="center">
-                <LatestEvent open={open} handleClose={() => setOpen(false)} setOpen={setOpen}/>
-            </Box>:<></>} */}
+            
 
 
-            {/* Scroll to Top FAB */}
             <Fab
                 aria-label="scroll-top"
                 sx={{
