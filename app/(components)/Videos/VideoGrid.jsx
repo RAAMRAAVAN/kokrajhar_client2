@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { Box, Grid, IconButton, Typography, useTheme } from '@mui/material';
+import { Box, Grid, Grid2, IconButton, Typography, useTheme } from '@mui/material';
 import { LatestVideos } from '@/lib/fetchData';
 import { PlayCircleOutline } from '@mui/icons-material';
 import LatestEvent from './LatestEvent/LatestEvent';
@@ -133,35 +133,49 @@ const VideoGrid = ({ LatestVideosData }) => {
         }}>
           <LatestEvent open={open} setOpen={setOpen} selectedVideo={LatestVideosData[selectedVideo]} />
         </Box> : <></>}
-        <Grid container spacing={3}>
-          {custom_array.map((value, index) => {
-            return (
-            <>
-              <Grid item md={3} xs={12} container spacing={1}>
-                <Grid item xs={12}>
-                  <ScrollReveal animation="grow" timeout={1000}><VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={0 + index * 5} /></ScrollReveal>
-                </Grid>
-                <Grid item xs={12}>
-                  <ScrollReveal animation="grow" timeout={1000}><VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={2 + index * 5} /></ScrollReveal>
-                </Grid>
-              </Grid>
-
-              <Grid item md={6} xs={12} display='flex' alignItems='center'>
-                <ScrollReveal animation="grow" timeout={1000}><VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={4 + index * 5} /></ScrollReveal>
-              </Grid>
-
-              <Grid item md={3} xs={12} container spacing={1}>
-                <Grid item xs={12}>
-                  <ScrollReveal animation="grow" timeout={1000}><VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={1 + index * 5} /></ScrollReveal>
-                </Grid>
-                <Grid item xs={12}>
-                  <ScrollReveal animation="grow" timeout={1000}><VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={3 + index * 5} /></ScrollReveal>
-                </Grid>
-              </Grid>
-            </>
-            )
-          })}
+        
+<Grid container spacing={3}>
+  {custom_array.map((value, index) => {
+    return (
+      <Grid item xs={12} key={index} container spacing={3}>
+        
+        <Grid item md={3} xs={12} container spacing={1}>
+          <Grid item xs={12}>
+            <ScrollReveal animation="grow" timeout={1000}>
+              <VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={0 + index * 5} />
+            </ScrollReveal>
+          </Grid>
+          <Grid item xs={12}>
+            <ScrollReveal animation="grow" timeout={1000}>
+              <VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={2 + index * 5} />
+            </ScrollReveal>
+          </Grid>
         </Grid>
+
+        <Grid item md={6} xs={12} display="flex" alignItems="center">
+          <ScrollReveal animation="grow" timeout={1000}>
+            <VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={4 + index * 5} />
+          </ScrollReveal>
+        </Grid>
+
+        <Grid item md={3} xs={12} container spacing={1}>
+          <Grid item xs={12}>
+            <ScrollReveal animation="grow" timeout={1000}>
+              <VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={1 + index * 5} />
+            </ScrollReveal>
+          </Grid>
+          <Grid item xs={12}>
+            <ScrollReveal animation="grow" timeout={1000}>
+              <VideoCard LatestVideosData={LatestVideosData} setOpen={setOpen} setSelectedVideo={setSelectedVideo} id={3 + index * 5} />
+            </ScrollReveal>
+          </Grid>
+        </Grid>
+
+      </Grid>
+    );
+  })}
+</Grid>
+
       </Box>
     );
 };
